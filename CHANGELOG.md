@@ -4,3 +4,4 @@
 - Implemented core scheduler model, tests, docs, and CI setup.
 - refactor: simplify scheduler state transitions (day 7)
 - test: expand FIFO regression checks (day 8)
+- docs: clarify demo and usage guidance (day 9)
