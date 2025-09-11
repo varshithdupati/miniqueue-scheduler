@@ -5,3 +5,4 @@
 - refactor: simplify scheduler state transitions (day 7)
 - test: expand FIFO regression checks (day 8)
 - docs: clarify demo and usage guidance (day 9)
+- chore: tidy maintenance and notes (day 10)
