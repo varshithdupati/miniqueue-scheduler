@@ -10,3 +10,4 @@
 - fix: improve queue edge-case handling (day 12)
 - refactor: simplify scheduler state transitions (day 13)
 - test: expand FIFO regression checks (day 14)
+- docs: clarify demo and usage guidance (day 15)
