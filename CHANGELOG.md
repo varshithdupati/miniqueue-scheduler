@@ -9,3 +9,4 @@
 - feat: polish demo output for queue runs (day 11)
 - fix: improve queue edge-case handling (day 12)
 - refactor: simplify scheduler state transitions (day 13)
+- test: expand FIFO regression checks (day 14)
