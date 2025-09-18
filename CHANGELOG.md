@@ -13,3 +13,4 @@
 - docs: clarify demo and usage guidance (day 15)
 - chore: tidy maintenance and notes (day 16)
 - feat: polish demo output for queue runs (day 17)
+- fix: improve queue edge-case handling (day 18)
