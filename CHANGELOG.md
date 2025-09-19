@@ -14,3 +14,4 @@
 - chore: tidy maintenance and notes (day 16)
 - feat: polish demo output for queue runs (day 17)
 - fix: improve queue edge-case handling (day 18)
+- refactor: simplify scheduler state transitions (day 19)
