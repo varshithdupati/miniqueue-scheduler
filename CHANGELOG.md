@@ -17,3 +17,4 @@
 - refactor: simplify scheduler state transitions (day 19)
 - test: expand FIFO regression checks (day 20)
 - docs: clarify demo and usage guidance (day 21)
+- chore: tidy maintenance and notes (day 22)
