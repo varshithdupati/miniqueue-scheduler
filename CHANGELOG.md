@@ -24,3 +24,4 @@
 - test: expand FIFO regression checks (day 26)
 - docs: clarify demo and usage guidance (day 27)
 - chore: tidy maintenance and notes (day 28)
+- feat: polish demo output for queue runs (day 29)
