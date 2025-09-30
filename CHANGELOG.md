@@ -25,3 +25,4 @@
 - docs: clarify demo and usage guidance (day 27)
 - chore: tidy maintenance and notes (day 28)
 - feat: polish demo output for queue runs (day 29)
+- fix: improve queue edge-case handling (day 30)
