@@ -1,4 +1,4 @@
-# MiniQueue Scheduler (September 2025)
+# MiniQueue Scheduler
 
 Systems-focused Rust project that models a tiny FIFO scheduler used by worker services.
 
